@@ -1,0 +1,415 @@
+/**
+ * Admin styles for WC Fake Order Generator.
+ *
+ * @author Hossein <hi@hossein.uk>
+ * @package WC_Fake_Order_Generator
+ */
+
+/* ── Layout ── */
+.fog-wrap { max-width: 1200px; }
+
+.fog-layout {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 24px;
+    margin-top: 20px;
+    align-items: start;
+}
+
+@media ( max-width: 960px ) {
+    .fog-layout { grid-template-columns: 1fr; }
+}
+
+/* ── Title ── */
+.fog-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px !important;
+}
+
+.fog-title .dashicons { font-size: 26px; width: 26px; height: 26px; color: #7c3aed; }
+
+.fog-version {
+    font-size: 13px;
+    font-weight: 400;
+    color: #888;
+    margin-left: 6px;
+}
+
+/* ── Notice ── */
+.fog-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 12px 16px;
+    border-left: 4px solid #f59e0b;
+    background: #fffbeb;
+    border-radius: 4px;
+    margin-top: 16px;
+    font-size: 13.5px;
+    line-height: 1.5;
+}
+
+.fog-notice .dashicons { color: #f59e0b; }
+
+/* ── Card ── */
+.fog-card {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,.06);
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.fog-card-header {
+    background: #f8fafc;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 14px 20px;
+}
+
+.fog-card-header h2 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+/* ── Sections ── */
+.fog-section {
+    padding: 20px 24px;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.fog-section:last-of-type { border-bottom: none; }
+
+.fog-section-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #374151;
+    margin: 0 0 16px;
+}
+
+.fog-section-title .dashicons { color: #7c3aed; font-size: 18px; width: 18px; height: 18px; }
+
+/* ── Fields ── */
+.fog-field-row {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.fog-field {
+    flex: 1;
+    min-width: 140px;
+}
+
+.fog-field-center {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 12px;
+    flex: 0;
+}
+
+.fog-field label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #374151;
+    margin-bottom: 6px;
+}
+
+.fog-input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #1e293b;
+    transition: border-color .15s;
+    box-sizing: border-box;
+}
+
+.fog-input:focus {
+    border-color: #7c3aed;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(124,58,237,.1);
+}
+
+.fog-select {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #1e293b;
+    background: #fff;
+    height: 38px;
+}
+
+.fog-select:focus {
+    border-color: #7c3aed;
+    outline: none;
+}
+
+.fog-help {
+    font-size: 12px;
+    color: #64748b;
+    margin: 6px 0 0;
+}
+
+.fog-arrow { font-size: 20px; color: #94a3b8; }
+
+/* ── Status Rows ── */
+.fog-status-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+    padding: 10px 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    transition: border-color .15s;
+}
+
+.fog-status-row:hover { border-color: #c4b5fd; }
+
+.fog-status-select-wrap { flex: 2; min-width: 160px; }
+
+.fog-status-pct-wrap {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex: 0 0 90px;
+}
+
+.fog-pct-input { width: 65px !important; text-align: center; }
+
+.fog-pct-symbol { font-size: 14px; color: #64748b; }
+
+.fog-status-bar-wrap {
+    flex: 1;
+    height: 8px;
+    background: #e2e8f0;
+    border-radius: 4px;
+    overflow: hidden;
+    min-width: 60px;
+}
+
+.fog-status-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #7c3aed, #a855f7);
+    border-radius: 4px;
+    transition: width .3s ease;
+}
+
+.fog-status-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 12px;
+}
+
+.fog-pct-total-wrap {
+    font-size: 13px;
+    color: #374151;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.fog-pct-total { font-weight: 700; font-size: 15px; color: #1e293b; }
+
+.fog-pct-ok    { color: #10b981; font-size: 16px; font-weight: 700; }
+.fog-pct-error { color: #ef4444; font-size: 16px; font-weight: 700; }
+
+/* ── Buttons ── */
+.fog-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    border: none;
+    transition: all .15s;
+    text-decoration: none;
+}
+
+.fog-btn-primary {
+    background: #7c3aed;
+    color: #fff;
+}
+
+.fog-btn-primary:hover { background: #6d28d9; color: #fff; }
+.fog-btn-primary:disabled { background: #c4b5fd; cursor: not-allowed; }
+
+.fog-btn-secondary {
+    background: #f1f5f9;
+    color: #374151;
+    border: 1px solid #e2e8f0;
+}
+
+.fog-btn-secondary:hover { background: #e2e8f0; }
+
+.fog-btn-danger {
+    background: #fff;
+    color: #ef4444;
+    border: 1px solid #fca5a5;
+}
+
+.fog-btn-danger:hover { background: #fef2f2; }
+
+.fog-btn-large {
+    padding: 12px 24px;
+    font-size: 14px;
+}
+
+.fog-btn-remove-status {
+    background: none;
+    border: none;
+    color: #94a3b8;
+    padding: 4px;
+    border-radius: 4px;
+    cursor: pointer;
+    flex: 0 0 auto;
+}
+
+.fog-btn-remove-status:hover { color: #ef4444; background: #fef2f2; }
+.fog-btn-remove-status .dashicons { font-size: 16px; width: 16px; height: 16px; }
+
+/* ── Actions ── */
+.fog-actions {
+    display: flex;
+    gap: 12px;
+    padding: 20px 24px;
+    flex-wrap: wrap;
+}
+
+/* ── Progress Card ── */
+.fog-progress-body { padding: 20px; }
+
+.fog-progress-bar-wrap {
+    height: 20px;
+    background: #e2e8f0;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+}
+
+.fog-progress-bar-inner {
+    height: 100%;
+    background: linear-gradient(90deg, #7c3aed, #a855f7);
+    border-radius: 10px;
+    transition: width .4s ease;
+}
+
+.fog-progress-stats {
+    font-size: 13px;
+    color: #374151;
+    text-align: center;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.fog-progress-stats span { font-weight: 700; }
+
+.fog-progress-status {
+    font-size: 12px;
+    color: #64748b;
+    text-align: center;
+    min-height: 20px;
+    margin-top: 6px;
+}
+
+.fog-error-list {
+    margin-top: 12px;
+    max-height: 120px;
+    overflow-y: auto;
+    font-size: 12px;
+    color: #ef4444;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    border-radius: 4px;
+    padding: 8px;
+}
+
+/* ── Info Card ── */
+.fog-info-body { padding: 16px 20px; }
+
+.fog-info-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.fog-info-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    font-size: 13px;
+    color: #374151;
+    padding: 6px 0;
+    border-bottom: 1px solid #f1f5f9;
+    line-height: 1.5;
+}
+
+.fog-info-list li:last-child { border-bottom: none; }
+
+.fog-info-list .dashicons { flex-shrink: 0; margin-top: 1px; }
+
+.fog-icon-green  { color: #10b981; }
+.fog-icon-yellow { color: #f59e0b; }
+
+/* ── Stats Card ── */
+.fog-stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    font-size: 13px;
+    border-bottom: 1px solid #f1f5f9;
+    color: #374151;
+}
+
+.fog-stat-row:last-child { border-bottom: none; }
+.fog-stat-row strong { color: #7c3aed; font-size: 15px; }
+
+/* ── Spinner ── */
+.fog-spinner {
+    display: inline-block;
+    width: 14px;
+    height: 14px;
+    border: 2px solid rgba(255,255,255,.4);
+    border-top-color: #fff;
+    border-radius: 50%;
+    animation: fog-spin .6s linear infinite;
+    margin-right: 4px;
+}
+
+.fog-spinner-danger {
+    border-top-color: #ef4444;
+    border-color: rgba(239, 68, 68, 0.3);
+}
+
+/* ── Success Flash ── */
+.fog-success-flash {
+    padding: 12px 16px;
+    background: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: 6px;
+    color: #065f46;
+    font-size: 13px;
+    margin: 12px 0 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
